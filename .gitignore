@@ -1,0 +1,5 @@
+# build outputs / downloads (regenerate with setup.ps1)
+dist/
+downloads/
+lib/webview2/
+build/runtime-test/
